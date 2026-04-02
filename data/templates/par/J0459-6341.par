@@ -1,0 +1,38 @@
+# Created: 2024-05-09T03:38:29.583630
+# PINT_version: 0.9.8+269.g080d65cf
+# User: bgonchar
+# Host: farnarkle2
+# OS: Linux-5.14.0-362.24.1.el9_3.x86_64-x86_64-with-glibc2.35
+# Python: 3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0]
+# Format: pint
+PSRJ                           J0459-6341
+EPHEM                               DE436
+CLK                              TT(BIPM)
+UNITS                                 TDB
+START              45000.0000000000000000
+FINISH             60000.0000000000000000
+TIMEEPH                              FB90
+T2CMETHOD                        IAU2000B
+DILATEFREQ                              N
+DMDATA                                  N
+NTOA                                    0
+TRES                                  5.8
+ELONG                  17.368363956451649 1 0.10000000000000000555
+ELAT                  -83.062549468752223 1 0.10000000000000000555
+PMELONG                17.824566753803264 1 0.1000000015505198
+PMELAT                  9.488705449489764 1 0.1000000015505198
+PX                     2.8854867162024176 1 0.1
+ECL                              IERS2010
+POSEPOCH           54999.9998161703821147
+F0                   734.7833475252137533 1 1.0000000155051979176e-05
+F1               7.820424272152064638e-16 1 1.0000000310103960755e-18
+PEPOCH             54999.9998161703821147
+CORRECT_TROPOSPHERE                         N
+PLANET_SHAPIRO                          N
+NE_SW                                 4.0
+SWM                                   0.0
+DM                   33.19947524294309642 0 0.10000000155051979176
+DMEPOCH            54999.9998161703821147
+TZRMJD             55000.0000000000000000
+TZRSITE                                 3
+TZRFRQ                             1440.0
